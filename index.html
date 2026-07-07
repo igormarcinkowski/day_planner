@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zadania do wykonania</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Zadania na najbliższy tydzień</h2>
+    <form>
+        <fieldset>
+            <legend>Uzupełnij dane zadań</legend>
+            <table>
+                <tbody id="tbody">
+                    <tr>
+                    <th>Nazwa zadania</th>
+                    <th>Przedmiot</th>
+                    <th>Termin</th>
+                    <th>Trudność</th>
+                    <th>Czasochłonność</th>
+                    <th>Ilość dni potrzebna do nauki</th>
+                </tr>
+                <tr>
+                    <td><input type="text" pattern="^[A-Z][a-zęółśążźćń\s]{2,30}$" id="nazwa1" required></td>
+                    <td>
+                        <select name="przedmiot1" id="przedmiot1">
+                            <option value="polski">Polski</option>
+                            <option value="angielski">Angielski</option>
+                            <option value="niemiecki">Niemiecki</option>
+                            <option value="matematyka">Matematyka</option>
+                            <option value="informatyka">Informatyka</option>
+                            <option value="pai">PAI</option>
+                            <option value="historia">Historia</option>
+                            <option value="geografia">Geografia</option>
+                            <option value="sbd">SBD</option>
+                            <option value="abd">ABD</option>
+                        </select>
+                    </td>
+                    <td><input type="date" id="data1" class="data"></td>
+                    <td><input type="range" min="1" max="5" value="1" id="trudnosc1" oninput="zmiana(1)"></td>
+                    <td><input type="range" min="1" max="5" value="1" id="czas1" oninput="zmiana(1)"></td>
+                    <td><input type="text" id="ilosc1" readonly value="1"></td>
+                </tr>
+                </tbody>
+            </table>
+            <input type="button" value="Dodaj wiersz" onclick="dodajWiersz()">
+            <input type="button" value="Usuń wiersz" onclick="usunWiersz()">
+        </fieldset>
+        <input type="submit" value="Zakończ">
+    </form>
+    <script src="skrypt.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+/* Ogólne ustawienia strony */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Nagłówek */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+/* Formularz */
+form {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Fieldset */
+fieldset {
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+legend {
+    font-size: 20px;
+    padding: 0 10px;
+    color: #2980b9;
+    font-weight: bold;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th {
+    background: #3498db;
+    color: white;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 4px;
+}
+
+td {
+    padding: 10px;
+}
+
+/* Inputy i selecty */
+input[type="text"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52,152,219,0.5);
+}
+
+/* Range */
+input[type="range"] {
+    width: 100%;
+}
+
+/* Przyciski */
+input[type="button"],
+input[type="submit"] {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.25s;
+    margin-right: 10px;
+}
+
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background: #217dbb;
+    transform: scale(1.03);
+}
+
+/* Responsywność */
+@media (max-width: 768px) {
+    th, td {
+        font-size: 13px;
+        padding: 6px;
+    }
+
+    input[type="button"],
+    input[type="submit"] {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
